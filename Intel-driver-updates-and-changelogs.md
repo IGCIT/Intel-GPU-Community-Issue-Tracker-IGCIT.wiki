@@ -2,7 +2,7 @@
 
 **Stable release**
 
-[download](https://downloadcenter.intel.com/it/download/30100/Grafica-Intel-Windows-10-driver-DCH) - [release notes](https://downloadmirror.intel.com/30100/eng/ReleaseNotes_100.9126.pdf)
+[download](https://downloadcenter.intel.com/it/download/30148/Grafica-Intel-Windows-10-driver-DCH) - [release notes](https://downloadmirror.intel.com/30148/eng/ReleaseNotes_100.9168.pdf)
 
 **Beta release**
 
