@@ -11,6 +11,13 @@
 
 ### Addional changes (thanks to [Valkirie](https://github.com/Valkirie))
 
+#### Driver update 9168:
+* New extensions:
+```
+- VK_KHR_fragment_shading_rate
+- VK_EXT_calibrated_timestamps
+```
+
 #### Driver update 9126:
 * New extensions:
 ```
