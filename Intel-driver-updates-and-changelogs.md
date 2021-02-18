@@ -1,17 +1,17 @@
 ## Intel driver updates and changelogs for integrated GPUs
 
-**Stable release**
+**Stable release** (9168)
 
 [download](https://downloadcenter.intel.com/download/30148/Intel-Graphics-Windows-10-DCH-Drivers) - [release notes](https://downloadmirror.intel.com/30148/eng/ReleaseNotes_100.9168.pdf)
 
-**Beta release**
+**Beta release** (9313)
 
 [download](https://downloadcenter.intel.com/download/30248/Intel-Graphics-BETA-Windows-10-DCH-Drivers) - [release notes](https://downloadmirror.intel.com/30248/eng/ReleaseNotes_100.9313.pdf)
 
 
 ### Addional changes (thanks to [Valkirie](https://github.com/Valkirie))
 
-#### Driver update 9168:
+#### Driver update 9313:
 * Vulkan API Version: 1.2.167
 
 #### Driver update 9168:
