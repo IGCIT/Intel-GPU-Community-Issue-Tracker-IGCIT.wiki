@@ -2,16 +2,20 @@
 
 **Stable release**
 
-[download](https://downloadcenter.intel.com/it/download/30148/Grafica-Intel-Windows-10-driver-DCH) - [release notes](https://downloadmirror.intel.com/30148/eng/ReleaseNotes_100.9168.pdf)
+[download](https://downloadcenter.intel.com/download/30148/Intel-Graphics-Windows-10-DCH-Drivers) - [release notes](https://downloadmirror.intel.com/30148/eng/ReleaseNotes_100.9168.pdf)
 
 **Beta release**
 
-[download](https://downloadcenter.intel.com/it/download/30070/Grafica-Intel-Beta-Windows-10-driver-DCH) - [release notes](https://downloadmirror.intel.com/30070/eng/ReleaseNotes_100.9077%20BETA.pdf)
+[download](https://downloadcenter.intel.com/download/30248/Intel-Graphics-BETA-Windows-10-DCH-Drivers) - [release notes](https://downloadmirror.intel.com/30248/eng/ReleaseNotes_100.9313.pdf)
 
 
 ### Addional changes (thanks to [Valkirie](https://github.com/Valkirie))
 
 #### Driver update 9168:
+* Vulkan API Version: 1.2.167
+
+#### Driver update 9168:
+* Vulkan API Version: 1.2.162
 * New extensions:
 ```
 - VK_KHR_fragment_shading_rate
