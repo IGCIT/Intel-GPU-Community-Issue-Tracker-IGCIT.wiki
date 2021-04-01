@@ -4,15 +4,21 @@ Some games may provide custom logs to ease the debug of issues in their user set
 
 _Rocket League_ is an example: [How Do I Gather Logs? - Rocket League](https://support.rocketleague.com/hc/en-us/articles/360023645894-How-Do-I-Gather-Logs-)
 
+---
+
 Look for this information in the game or developer site, but if you can't find anything useful, you can usually look for them in one of the following locations:
 
-* My Documents folder
+### Documents folder
 
 ![](images/documents.jpg)
+
+---
 
 * Saved Games folder
 
 ![](images/savedgames.jpg)
+
+---
 
 * AppData/Local folder
 
@@ -41,6 +47,8 @@ Type **%appdata%** and click **Ok**
 Go back to the parent folder and you are now in AppData folder
 
 ![](images/local.jpg)
+
+---
 
 Once you are in one of these folders, you must find the game folder.
 
