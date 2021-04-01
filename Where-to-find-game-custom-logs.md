@@ -7,9 +7,11 @@ _Rocket League_ is an example: [How Do I Gather Logs? - Rocket League](https://s
 Look for this information in the game or developer site, but if you can't find anything useful, you can usually look for them in one of the following locations:
 
 * My Documents folder
+
 ![](images/documents.jpg)
 
 * Saved Games folder
+
 ![](images/savedgames.jpg)
 
 * AppData/Local folder
@@ -25,15 +27,19 @@ Go to C:\Users\ _**YourUserName**_ \AppData
 **[Option 2]**
 
 Right click Windows icon
+
 ![](images/startBtn.jpg)
 
 Open Run
+
 ![](images/run.jpg)
 
 Type **%appdata%** and click **Ok**
+
 ![](images/appdata.jpg)
 
 Go back to the parent folder and you are now in AppData folder
+
 ![](images/local.jpg)
 
 Once you are in one of these folders, you must find the game folder.
