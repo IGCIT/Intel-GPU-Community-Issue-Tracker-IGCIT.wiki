@@ -14,13 +14,13 @@ Look for this information in the game or developer site, but if you can't find a
 
 ---
 
-* Saved Games folder
+### Saved Games folder
 
 ![](images/savedgames.jpg)
 
 ---
 
-* AppData/Local folder
+### AppData/Local folder
 
 **[Option 1]**
 
