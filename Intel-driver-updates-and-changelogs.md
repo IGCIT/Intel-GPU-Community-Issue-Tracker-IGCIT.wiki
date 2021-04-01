@@ -1,8 +1,8 @@
 ## Intel driver updates and changelogs for integrated GPUs
 
-**Stable release** (9168)
+**Stable release** (9316)
 
-[download](https://downloadcenter.intel.com/download/30148/Intel-Graphics-Windows-10-DCH-Drivers) - [release notes](https://downloadmirror.intel.com/30148/eng/ReleaseNotes_100.9168.pdf)
+[download](https://downloadcenter.intel.com/download/30266/Intel-Graphics-Windows-10-DCH-Drivers) - [release notes](https://downloadmirror.intel.com/30266/eng/ReleaseNotes_100.9316.pdf)
 
 **Beta release** (9313)
 
