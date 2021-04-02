@@ -4,11 +4,16 @@
 
 ## Wiki Content
 
-**Tools**
+**Drivers**
 
 ---
 
 * [Driver updates and changelogs](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/Intel-driver-updates-and-changelogs)
+
+**Tools**
+
+---
+
 * [IGCIT Driver Switch](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/igcit-driver-switch)
 
 **How Tos**
