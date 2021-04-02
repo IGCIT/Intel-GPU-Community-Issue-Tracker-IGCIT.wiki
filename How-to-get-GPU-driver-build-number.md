@@ -1,4 +1,4 @@
-You can get the GPU build number by using [**_IGCIT Helper_**](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/releases/latest)
+You can get the GPU driver build number by using [**_IGCIT Helper_**](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/releases/latest)
 
 ---
 
