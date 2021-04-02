@@ -17,23 +17,23 @@ Windows screenshot app is not always reliable, so let's disable it!
 
 * Right click _**Windows start button**_
 
-![](img/startBtn.jpg)
+![](images/startBtn.jpg)
 
 * Open _**Settings**_
 
-![](img/windowsSettings.jpg)
+![](images/windowsSettings.jpg)
 
 * Open _**Ease of Access**_ settings
 
-![](img/windowsSettingsEOA.jpg)
+![](images/windowsSettingsEOA.jpg)
 
 * Scroll down to _**Keyboard**_ and select it
 
-![](img/windowsSettingsKbd.jpg)
+![](images/windowsSettingsKbd.jpg)
 
 * Scroll down to _**Print Screen shortcut**_ and disable it
 
-![](img/windowsSettingsShot.jpg)
+![](images/windowsSettingsShot.jpg)
 
 #### 2. Install [Lightshot](https://app.prntscr.com/en/index.html)
 
@@ -45,15 +45,15 @@ This small utility will let you take a screenshot quickly and easily.
 
 You should now have a new icon in your _System tray_.
 
-![](img/lightshotTray.jpg)
+![](images/lightshotTray.jpg)
 
 * Right click on _**Lightshot**_ icon
 * Open _Lightshot_ _**Options**_
 
-![](img/lightshotOpts.jpg)
+![](images/lightshotOpts.jpg)
 
 * Set your options as follows:
 
-![](img/lightshotOptsSet.jpg)
+![](images/lightshotOptsSet.jpg)
 
 Windows screenshot shortcut will now run _Lightshot_.

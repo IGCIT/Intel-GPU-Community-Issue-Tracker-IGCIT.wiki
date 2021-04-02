@@ -6,20 +6,20 @@ You can get the CPU name by using [**_IGCIT Helper_**](https://github.com/IGCIT/
 
 Right click _**Windows start button**_
 
-![](img/startBtn.jpg)
+![](images/startBtn.jpg)
 
 Open _**Settings**_
 
-![](img/windowsSettings.jpg)
+![](images/windowsSettings.jpg)
 
 Open _**System**_ settings
 
-![](img/sysSettings.jpg)
+![](images/sysSettings.jpg)
 
 Scroll down to _**About**_ and select it
 
-![](img/about.jpg)
+![](images/about.jpg)
 
 Get your _**Processor**_ name from here
 
-![](img/cpuname.jpg)
+![](images/cpuname.jpg)
