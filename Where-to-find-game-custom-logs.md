@@ -32,7 +32,7 @@ Go to C:\Users\ _**YourUserName**_ \AppData
 
 **[Option 2]**
 
-Right click Windows icon
+Right click Windows start button
 
 ![](images/startBtn.jpg)
 
