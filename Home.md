@@ -2,7 +2,20 @@
 
 [[/images/igcit-social-logo.png|IGCIT LOGO]]
 
-**Content**:
+## Wiki Content
+
+**Tools**
+
+---
+
 * [Driver updates and changelogs](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/Intel-driver-updates-and-changelogs)
 * [IGCIT Driver Switch](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/igcit-driver-switch)
+
+**How Tos**
+
+---
+* [How to get the CPU name](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/How-to-get-CPU-name)
+* [How to get the GPU driver build](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/How-to-get-GPU-driver-build-number)
+* [How to get the Windows build number](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/How-to-get-Windows-build-number)
+* [How to take in-game screenshots](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/How-to-take-in-game-screenshots)
 * [Where to find game custom logs](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/Where-to-find-game-custom-logs)
