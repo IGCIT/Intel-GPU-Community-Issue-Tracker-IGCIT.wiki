@@ -4,12 +4,19 @@
 
 [download](https://downloadcenter.intel.com/download/30266/Intel-Graphics-Windows-10-DCH-Drivers) - [release notes](https://downloadmirror.intel.com/30266/eng/ReleaseNotes_100.9316.pdf)
 
-**Beta release** (9313)
+**Beta release** (9466)
 
-[download](https://downloadcenter.intel.com/download/30248/Intel-Graphics-BETA-Windows-10-DCH-Drivers) - [release notes](https://downloadmirror.intel.com/30248/eng/ReleaseNotes_100.9313.pdf)
+[download](https://downloadcenter.intel.com/download/30381/Intel-Graphics-Windows-10-DCH-Drivers) - [release notes](https://downloadmirror.intel.com/30381/eng/ReleaseNotes_100.9466.pdf)
 
 
 ### Addional changes (thanks to [Valkirie](https://github.com/Valkirie))
+
+#### Driver update 9466:
+* Vulkan API Version: 1.2.170
+* VK_EXT_image_robustness
+* VK_KHR_performance_query
+* VK_KHR_shader_terminate_invocation
+* VK_EXT_global_priority
 
 #### Driver update 9313:
 * Vulkan API Version: 1.2.167
