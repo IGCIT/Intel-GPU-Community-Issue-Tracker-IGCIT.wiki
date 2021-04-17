@@ -13,10 +13,13 @@
 
 #### Driver update 9466:
 * Vulkan API Version: 1.2.170
-* VK_EXT_image_robustness
-* VK_KHR_performance_query
-* VK_KHR_shader_terminate_invocation
-* VK_EXT_global_priority
+* New extensions:
+```
+- VK_EXT_image_robustness
+- VK_KHR_performance_query
+- VK_KHR_shader_terminate_invocation
+- VK_EXT_global_priority
+```
 
 #### Driver update 9313:
 * Vulkan API Version: 1.2.167
