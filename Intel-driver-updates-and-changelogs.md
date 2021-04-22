@@ -23,6 +23,9 @@
 
 #### Driver update 9313:
 * Vulkan API Version: 1.2.167
+```
+- Nothing
+```
 
 #### Driver update 9168:
 * Vulkan API Version: 1.2.162
