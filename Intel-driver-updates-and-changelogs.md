@@ -23,6 +23,7 @@
 
 #### Driver update 9313:
 * Vulkan API Version: 1.2.167
+* New extensions:
 ```
 - Nothing
 ```
