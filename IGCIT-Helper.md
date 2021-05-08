@@ -13,3 +13,5 @@ _IGCIT Helper_ generated images have the following name:
 **IGCITHelper_deviceInfo-_timestamp_.png**
 
 Example: _IGCITHelper_deviceInfo-637561091612341293.png_
+
+The image will be generated in the same directory of _IGCIT Helper_ executable, so make sure you have enough permissions to write a file in that location.
