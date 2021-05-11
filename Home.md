@@ -6,20 +6,25 @@
 
 **Drivers**
 
----
-
 * [Driver updates and changelogs](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/Intel-driver-updates-and-changelogs)
 
-**Tools**
-
 ---
+
+**Tools**
 
 * [IGCIT Driver Switch](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/igcit-driver-switch)
 * [IGCIT Helper](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/IGCIT-Helper)
 
-**How Tos**
+---
+
+**CPU bugs and workarounds**
+
+* [CPU specific bugs and workarounds](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/CPU-specific-bugs-and-workarounds)
 
 ---
+
+**How Tos**
+
 * [How to get the CPU name](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/How-to-get-CPU-name)
 * [How to get the GPU driver build](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/How-to-get-GPU-driver-build-number)
 * [How to get the Windows build number](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/How-to-get-Windows-build-number)
