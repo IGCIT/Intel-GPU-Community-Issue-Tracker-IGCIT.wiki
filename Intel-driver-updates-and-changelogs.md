@@ -11,6 +11,16 @@
 
 ### Addional changes (thanks to [Valkirie](https://github.com/Valkirie))
 
+#### Driver update 9616:
+* Vulkan API Version: 1.2.175
+* New extensions:
+```
+- VK_EXT_4444_formats
+- VK_KHR_synchronization2
+- VK_KHR_copy_commands2
+- VK_KHR_zero_initialize_workgroup_memory
+```
+
 #### Driver update 9466:
 * Vulkan API Version: 1.2.170
 * New extensions:
