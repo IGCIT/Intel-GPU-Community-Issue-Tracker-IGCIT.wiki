@@ -1,4 +1,4 @@
-# Ice Lake
+# Ice Lake / Tiger Lake
 
 **Unreal Engine games crash (OPENSSL_ia32cap)**
 
