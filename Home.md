@@ -28,6 +28,7 @@
 * [How to get the CPU name](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/How-to-get-CPU-name)
 * [How to get the GPU driver build](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/How-to-get-GPU-driver-build-number)
 * [How to get the Windows build number](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/How-to-get-Windows-build-number)
+* [How to enable small memory dumps](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/How-to-enable-small-memory-dumps-(crash-dumps))
 * [How to clear DirectX shader cache](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/How-to-clear-DirectX-shader-cache)
 * [How to take in-game screenshots](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/How-to-take-in-game-screenshots)
 * [Where to find game custom logs](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/Where-to-find-game-custom-logs)
