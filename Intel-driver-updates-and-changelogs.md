@@ -6,7 +6,7 @@
 
 **Beta release** (9616)
 
-[download](https://downloadcenter.intel.com/it/download/30500/Grafica-Intel-Beta-Windows-10-driver-DCH) - [release notes](https://downloadmirror.intel.com/30500/eng/ReleaseNotes_100.9667%20BETA.pdf)
+[download](https://downloadcenter.intel.com/it/download/30500/Grafica-Intel-Beta-Windows-10-driver-DCH) - [release notes](https://downloadmirror.intel.com/30500/eng/ReleaseNotes_100.9616%20BETA.pdf)
 
 
 ### Addional changes (thanks to [Valkirie](https://github.com/Valkirie))
