@@ -11,6 +11,13 @@
 
 ### Addional changes (thanks to [Valkirie](https://github.com/Valkirie))
 
+#### Driver update 9667:
+* Vulkan API Version: 1.2.177
+* New extensions:
+```
+- VK_EXT_vertex_input_dynamic_state
+```
+
 #### Driver update 9616:
 * Vulkan API Version: 1.2.175
 * New extensions:
