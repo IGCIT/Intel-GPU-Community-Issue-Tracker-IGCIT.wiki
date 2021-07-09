@@ -1,6 +1,6 @@
 ### IGCIT Driver Switch
 
-[[/images/igcit-driver-switch.png|IGCIT Driver Switch UI]]
+[[/images/igcit-driver-switch2.png|IGCIT Driver Switch UI]]
 
 #### Requirements
 * Windows 10 (64bit)
