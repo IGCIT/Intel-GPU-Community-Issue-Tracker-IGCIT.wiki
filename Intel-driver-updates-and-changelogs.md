@@ -1,15 +1,25 @@
 ## Intel driver updates and changelogs for integrated GPUs
 
-**Stable release** (9684)
+**Stable release** (9805)
 
-[download](https://downloadcenter.intel.com/download/30579/Intel-Graphics-Windows-DCH-Drivers) - [release notes](https://downloadmirror.intel.com/30579/eng/ReleaseNotes_100.9684.pdf)
+[download](https://www.intel.com/content/www/us/en/download/19344/intel-graphics-windows-dch-drivers.html) - [release notes](https://downloadmirror.intel.com/646152/releasenotes_100.9805.pdf)
 
 **Beta release** (9667)
 
-[download](https://downloadcenter.intel.com/it/download/30522/Grafica-Intel-Beta-Windows-10-driver-DCH) - [release notes](https://downloadmirror.intel.com/30522/eng/ReleaseNotes_100.9667%20BETA.pdf)
+[download](https://www.intel.com/content/www/us/en/download/19387/intel-graphics-beta-windows-10-dch-drivers.html) - [release notes](https://downloadmirror.intel.com/30522/eng/releasenotes_100.9667%20beta.pdf)
 
 
 ### Addional changes (thanks to [Valkirie](https://github.com/Valkirie))
+
+#### Driver update 9805:
+* Vulkan API Version: 1.2.184
+* New extensions:
+```
+- VK_EXT_memory_priority
+- VK_EXT_hdr_metadata
+- VK_EXT_provoking_vertex
+- VK_EXT_extended_dynamic_state2
+```
 
 #### Driver update 9667:
 * Vulkan API Version: 1.2.177
