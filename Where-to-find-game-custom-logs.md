@@ -32,11 +32,11 @@ Go to C:\Users\ _**YourUserName**_ \AppData
 
 **[Option 2]**
 
-Right click Windows start button
+Right click **Windows start button**
 
 ![](images/startBtn.jpg)
 
-Open Run
+Open **Run**
 
 ![](images/run.jpg)
 
@@ -44,7 +44,7 @@ Type **%appdata%** and click **Ok**
 
 ![](images/appdata.jpg)
 
-Go back to the parent folder and you are now in AppData folder
+Go back to the parent folder and you are now in **AppData** folder
 
 ![](images/local.jpg)
 
