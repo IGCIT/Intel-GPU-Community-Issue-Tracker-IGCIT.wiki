@@ -1,6 +1,6 @@
 ### IGCIT Helper
 
-![](/images/igcithelper/IGCITHelperScr.png)
+![](images/igcithelper/IGCITHelperScr.png)
 
 **IGCIT Helper** is small utility to easily extract all the required device information to submit an issue in **IGCIT**.
 
@@ -26,7 +26,7 @@ IGCIT Helper makes it easy to enable Windows _Small memory dump_ feature.
 
 Click **Enable Small Memory Dumps** under **Tools**
 
-![](/images/igcithelper/IGCITHelperToolsMdump.jpg)
+![](images/igcithelper/IGCITHelperToolsMdump.jpg)
 
 Since this operation requires Admin rights, Windows will ask you to grant more privileges to IGCIT Helper.
 
@@ -34,7 +34,7 @@ Press **Yes** to run _IGCIT Helper_ as Admin.
 
 If you don't have an active pagefile or it is too small, _IGCIT Helper_ will ask you to set automatic pagefile.
 
-![](/images/igcithelper/igcitHelperEnablePagefile.png)
+![](images/igcithelper/igcitHelperEnablePagefile.png)
 
 Press **Yes** to enable automatic pagefile.
 
@@ -42,10 +42,10 @@ Press **Yes** to enable automatic pagefile.
 
 Once done, _IGCIT Helper_ will ask you to reboot your device to apply the changes.
 
-![](/images/igcithelper/igcitHelperEnableMdumpReboot.png)
+![](images/igcithelper/igcitHelperEnableMdumpReboot.png)
 
 ### Edit TDR delay values
 
-![](/images/igcithelper/IGCITHelperToolsTDR.jpg)
+![](images/igcithelper/IGCITHelperToolsTDR.jpg)
 
 see [GPU drivers crash with long computations](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/GPU-drivers-crash-with-long-computations) for more info.
