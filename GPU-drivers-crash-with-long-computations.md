@@ -85,5 +85,5 @@ This is how it should looks like now
 
 ### Credits
 
-* @Saracchini for finding this
+* [Saracchini](https://github.com/Saracchini) for finding this
 * Abobe for _TDR crash_ documentation page
