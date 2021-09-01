@@ -21,15 +21,15 @@ Download latest version of **IGCIT Helper** from [Releases](https://github.com/I
 
 Open **Tools** menu and click **Edit TDR delay values**
 
-![](images/helpertdrset.jpg)
+![](images/tdrDelayWrkrnd/helpertdrset.jpg)
 
 Change **TdrDelay** and **TdrDdiDelay** value and click **Apply changes**
 
-![](images/helpertdrform.jpg)
+![](images/tdrDelayWrkrnd/helpertdrform.jpg)
 
 Click **Yes** to reboot your system and apply the changes
 
-![](images/helpertdrrbt.jpg)
+![](images/tdrDelayWrkrnd/helpertdrrbt.jpg)
 
 ### 2. Manually edit Windows registry values
 
