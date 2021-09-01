@@ -20,6 +20,7 @@
 **CPU bugs and workarounds**
 
 * [CPU specific bugs and workarounds](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/CPU-specific-bugs-and-workarounds)
+* [GPU drivers crash with long computations](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/GPU-drivers-crash-with-long-computations)
 
 ---
 
