@@ -25,6 +25,8 @@ Open **Tools** menu and click **Edit TDR delay values**
 
 Change **TdrDelay** and **TdrDdiDelay** value and click **Apply changes**
 
+(_60 is a recommended value, you are free to change that to whatever you need_)
+
 ![](images/tdrDelayWrkrnd/helpertdrform.jpg)
 
 Click **Yes** to reboot your system and apply the changes
