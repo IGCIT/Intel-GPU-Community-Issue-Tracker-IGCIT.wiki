@@ -4,9 +4,9 @@
 
 [download](https://www.intel.com/content/www/us/en/download/19344/intel-graphics-windows-10-windows-11-dch-drivers.html) - [release notes](https://downloadmirror.intel.com/648245/ReleaseNotes_100.9864.pdf)
 
-**Beta release** (9862)
+**Beta release** (9894)
 
-[download](https://www.intel.com/content/www/us/en/download/19387/intel-graphics-beta-windows-10-dch-drivers.html) - [release notes](https://downloadmirror.intel.com/646881/ReleaseNotes_100.9862_BETA.pdf)
+[download](https://www.intel.com/content/www/us/en/download/19387/intel-graphics-beta-windows-10-dch-drivers.html) - [release notes](https://downloadmirror.intel.com/648509/ReleaseNotes_100.9894_BETA.pdf)
 
 
 ### Addional changes (thanks to [Valkirie](https://github.com/Valkirie))
