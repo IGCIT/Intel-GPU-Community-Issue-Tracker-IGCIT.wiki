@@ -35,6 +35,20 @@ Click **Yes** to reboot your system and apply the changes
 
 ### 2. Manually edit Windows registry values
 
+#### - If you are using a non-admin Windows account:
+
+Open Windows start menu
+
+![](images/startBtn.jpg)
+
+Type **regedit** and **Run as administrator**
+
+![](images/regeditadmin.jpg)
+
+(screenshot courtesy of Hyatice)
+
+#### - If you are using a standard Windows account:
+
 Right click **Windows start button**
 
 ![](images/startBtn.jpg)
