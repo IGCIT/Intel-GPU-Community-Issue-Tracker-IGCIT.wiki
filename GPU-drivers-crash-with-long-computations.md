@@ -61,6 +61,8 @@ Type **regedit** and click **Ok**
 
 ![](images/tdrDelayWrkrnd/regeditrun.jpg)
 
+---
+
 Go to **HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\GraphicsDrivers**
 
 ![](images/tdrDelayWrkrnd/gfxdrvreg.jpg)
