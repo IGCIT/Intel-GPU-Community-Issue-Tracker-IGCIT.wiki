@@ -6,7 +6,7 @@ Run **enableCrashDumpsGeneration.bat** as Admin.
 
 ---
 
-#### Enable crash dumps
+### Enable crash dumps
 
 Open Windows start menu
 
