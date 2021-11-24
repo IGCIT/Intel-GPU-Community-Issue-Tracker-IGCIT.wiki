@@ -45,7 +45,7 @@ Reproduce your issue, and, when it occurs, look for the following locations:
 | ---------- | ---------- |
 | User-mode Application Crash dump | C:\AppCrashDumps |
 | Small memory dump file | %SystemRoot%\Minidump (default) |
-| LiveKernelReports | %SystemRoot%\Windows\LiveKernelReports\WATCHDOG |
+| LiveKernelReports | %SystemRoot%\LiveKernelReports\WATCHDOG |
 | Complete/active memory dump file | %SystemRoot%\MEMORY.DMP (default) |
 | App-specific dumps | Location set by the application |
 
