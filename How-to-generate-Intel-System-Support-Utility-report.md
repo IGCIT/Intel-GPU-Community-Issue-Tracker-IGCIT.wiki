@@ -26,6 +26,6 @@ Give it a name, select the output folder and click **Save**
 
 ![](images/ssu/ssusavetodisk.jpg)
 
-Upload the newly generated report to your issue
+Make sure to remove any sensitive data and upload the report to your issue
 
 ![](images/ssu/ssureportfile.jpg)
