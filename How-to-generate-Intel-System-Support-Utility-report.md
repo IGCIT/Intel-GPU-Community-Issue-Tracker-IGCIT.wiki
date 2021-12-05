@@ -30,7 +30,7 @@ Give it a name, select the output folder and click **Save**
 
 ---
 
-### Anonimyze SSU report
+### Anonymize SSU report
 
 ---
 
