@@ -74,7 +74,9 @@ Under **Tools** -> **Crash Dumps**, select **Extract dump files** (**internet co
 
 ![](images/obtainCrashDumps/igcithelperextdumps.png)
 
-_IGCIT Helper_ will now extract all the dumps in your system, except the memory dump, and compress them to a .7z encrypted archive
+All dumps in your system will be extracted, except the memory dump (See [dumps locations table](#dumps-locations-table))
+
+_IGCIT Helper_ will generate an encrypted compressed 7z archive
 
 Wait for _IGCIT Helper_ to complete this operation
 
@@ -104,15 +106,7 @@ Under **Tools** -> **Crash Dumps**, select **Fix watchdog dumps generation**
 
 ### Without IGCIT Helper
 
-Reproduce your issue, and, when it occurs, look for the following locations:
-
-| Dump Type  | Location |
-| ---------- | ---------- |
-| User-mode Application Crash dump | C:\AppCrashDumps |
-| Small memory dump file | %SystemRoot%\Minidump (default) |
-| LiveKernelReports | %SystemRoot%\LiveKernelReports\WATCHDOG |
-| Complete/active memory dump file | %SystemRoot%\MEMORY.DMP (default) |
-| App-specific dumps | Location set by the application |
+Reproduce your issue, and, when it occurs, look for the following locations: See [dumps locations table](#dumps-locations-table)
 
 Compress all the logs and attach the archive (.zip) to your issue
 
@@ -123,3 +117,14 @@ If _TDR_ dump files (**WATCHDOG\*.dmp**) are not generated any more, run the fol
 ```
 reg delete HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\CrashControl\LiveKernelReports\WATCHDOG /f
 ```
+
+
+### Dumps locations table
+
+| Dump Type  | Location |
+| ---------- | ---------- |
+| User-mode Application Crash dump | C:\AppCrashDumps |
+| Small memory dump file | %SystemRoot%\Minidump (default) |
+| LiveKernelReports | %SystemRoot%\LiveKernelReports\WATCHDOG |
+| Complete/active memory dump file | %SystemRoot%\MEMORY.DMP (default) |
+| App-specific dumps | Location set by the application |
