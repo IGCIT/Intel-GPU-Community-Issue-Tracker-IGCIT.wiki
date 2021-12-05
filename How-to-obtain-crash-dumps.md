@@ -1,6 +1,6 @@
-## Enable crash dumps
+# Enable crash dumps
 
-### IGCIT Helper
+## IGCIT Helper
 
 Download latest **IGCIT Helper** release from [here](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/releases)
 
@@ -12,13 +12,13 @@ Press **Yes** to continue and set all the required settings
 
 ![](images/obtainCrashDumps/igcithelpercdumpsconfr.png)
 
----
+## Command Prompt
 
-### Command Prompt
+---
 
 A batch file is available to ease this process: [enableCrashDumpsGeneration.zip](files/enableCrashDumpsGeneration.zip)
 
-Run **enableCrashDumpsGeneration.bat** as Admin.
+Run **enableCrashDumpsGeneration.bat** as Admin
 
 ---
 
@@ -49,9 +49,9 @@ reg add "HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Mem
 
 Reboot your device to apply the changes
 
-## Generate crash dumps
+# Generate crash dumps
 
-### With IGCIT Helper (Recommended)
+## With IGCIT Helper (Recommended)
 
 _IGCIT Helper_ will ask for Admin rights to perform the following actions
 
@@ -103,9 +103,7 @@ Under **Tools** -> **Crash Dumps**, select **Fix watchdog dumps generation**
 
 ![](images/obtainCrashDumps/igcithelpercdumpfwatch.png)
 
----
-
-### Without IGCIT Helper
+## Without IGCIT Helper
 
 Reproduce your issue, and, when it occurs, look for the following locations: See [dumps locations table](#dumps-locations-table)
 
@@ -121,7 +119,7 @@ reg delete HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\CrashControl\Live
 
 ---
 
-### Dumps locations table
+## Dumps locations table
 
 | Dump Type  | Location |
 | ---------- | ---------- |
