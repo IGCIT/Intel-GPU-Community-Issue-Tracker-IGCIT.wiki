@@ -26,4 +26,4 @@ see [GPU drivers crash with long computations](https://github.com/IGCIT/Intel-GP
 
 ![](images/igcithelper/igcithelperanonssu.png)
 
-see [How to generate Intel System Support Utility report](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/How-to-generate-Intel-System-Support-Utility-report#anonimyze-ssu-report)
+see [How to generate Intel System Support Utility report](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/How-to-generate-Intel-System-Support-Utility-report#anonymize-ssu-report)
