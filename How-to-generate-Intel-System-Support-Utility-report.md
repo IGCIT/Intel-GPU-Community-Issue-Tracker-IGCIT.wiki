@@ -26,6 +26,42 @@ Give it a name, select the output folder and click **Save**
 
 ![](images/ssu/ssusavetodisk.jpg)
 
-Make sure to remove any sensitive data and upload the report to your issue
-
 ![](images/ssu/ssureportfile.jpg)
+
+---
+
+### Anonimyze SSU report
+
+---
+
+The following data will be removed:
+
+ * MAC addresses
+ * Machine ID
+ * Machine name
+ * Your username
+
+---
+
+Download latest **IGCIT Helper** release from [here](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/releases)
+
+Under **Tools**, select **Anonymize SSU report**
+
+![](images/ssu/ssuanon.png)
+
+Select the SSU output file
+
+![](images/ssu/ssuanonselfile.png)
+
+If no errors occur, you will see a success message
+
+![](images/ssu/ssuanonsucc.png)
+
+Anonymized report is written to the same directory of your SSU report
+
+![](images/ssu/ssuanonoutf.png)
+
+Upload this file to your issue
+
+_It is recommended to make sure no sensitive data is still present before uploading!_
+

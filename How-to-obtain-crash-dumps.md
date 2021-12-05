@@ -1,4 +1,21 @@
-## How to obtain crash dumps
+### Enable crash dumps
+
+#### IGCIT Helper
+
+Download latest **IGCIT Helper** release from [here](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/releases)
+
+Under **Tools** -> **Crash Dumps**, select **Enable** (this requires Admin rights)
+
+![](images/obtainCrashDumps/igcithelperenablecdumps.png)
+
+Press **Yes** to continue and set all the required settins
+
+![](images/obtainCrashDumps/igcithelpercdumpsconfr.png)
+
+
+#### Command Prompt
+
+---
 
 A batch file is available to ease this process: [enableCrashDumpsGeneration.zip](files/enableCrashDumpsGeneration.zip)
 
@@ -6,19 +23,17 @@ Run **enableCrashDumpsGeneration.bat** as Admin.
 
 ---
 
-### Enable crash dumps
-
 Open Windows start menu
 
 ![](images/startBtn.jpg)
 
 Type **command prompt**
 
-![](images/enableCrashDumps/cmdpromtstart.jpg)
+![](images/obtainCrashDumps/cmdpromtstart.jpg)
 
 Open a command prompt as Administrator
 
-![](images/enableCrashDumps/cmdpromtadm.jpg)
+![](images/obtainCrashDumps/cmdpromtadm.jpg)
 
 Run the following commands
 
@@ -38,6 +53,52 @@ Reboot your device to apply the changes
 ---
 
 ### Generate crash dumps
+
+#### With IGCIT Helper (Recommended)
+
+_IGCIT Helper_ will ask for Admin rights to perform the following actions
+
+Under **Tools** -> **Crash Dumps**, select **Clear Windows dump folders**
+
+![](images/obtainCrashDumps/igcithelpercleardumps.png)
+
+Press **Yes** to confirm and delete old dump files
+
+![](images/obtainCrashDumps/igcithelpercleardconf.png)
+
+Under **Tools** -> **Crash Dumps**, select **Extract dump files** (**internet connection required**)
+
+![](images/obtainCrashDumps/igcithelperextdumps.png)
+
+_IGCIT Helper_ will now extract all the dumps in your system, except the memory dump, and compress them to a .7z encrypted archive
+
+Wait for _IGCIT Helper_ to complete this operation
+
+![](images/obtainCrashDumps/igcithelperextdwait.png)
+
+If no errors occur, you should see a message like this:
+
+![](images/obtainCrashDumps/igcithelperextdsucc.png)
+
+The output archive is placed in the same directory where _IGCIT Helper_ resides
+
+![](images/obtainCrashDumps/igcithelperextdarch.png)
+
+Do **NOT** rename the archive and upload it in your issue or, if its size is greater than 25Mb, upload it somewhere and paste the link
+
+The **-decKey** file contains the key to decrypt your dumps archive
+
+Do **NOT** upload the key file to your issue, nor its content!
+
+**Note**:
+
+If _TDR_ dump files (**WATCHDOG\*.dmp**) are not generated any more, do the following:
+
+Under **Tools** -> **Crash Dumps**, select **Fix watchdog dumps generation**
+
+![](images/obtainCrashDumps/igcithelpercdumpfwatch.png)
+
+### Without IGCIT Helper
 
 Reproduce your issue, and, when it occurs, look for the following locations:
 
