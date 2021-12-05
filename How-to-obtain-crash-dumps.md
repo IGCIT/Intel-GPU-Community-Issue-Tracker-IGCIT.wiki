@@ -12,10 +12,9 @@ Press **Yes** to continue and set all the required settings
 
 ![](images/obtainCrashDumps/igcithelpercdumpsconfr.png)
 
+---
 
 ### Command Prompt
-
----
 
 A batch file is available to ease this process: [enableCrashDumpsGeneration.zip](files/enableCrashDumpsGeneration.zip)
 
