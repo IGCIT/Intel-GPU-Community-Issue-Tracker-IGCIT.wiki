@@ -1,6 +1,6 @@
-### Enable crash dumps
+## Enable crash dumps
 
-#### IGCIT Helper
+### IGCIT Helper
 
 Download latest **IGCIT Helper** release from [here](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/releases)
 
@@ -13,7 +13,7 @@ Press **Yes** to continue and set all the required settins
 ![](images/obtainCrashDumps/igcithelpercdumpsconfr.png)
 
 
-#### Command Prompt
+### Command Prompt
 
 ---
 
@@ -50,11 +50,9 @@ reg add "HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Mem
 
 Reboot your device to apply the changes
 
----
+## Generate crash dumps
 
-### Generate crash dumps
-
-#### With IGCIT Helper (Recommended)
+### With IGCIT Helper (Recommended)
 
 _IGCIT Helper_ will ask for Admin rights to perform the following actions
 
