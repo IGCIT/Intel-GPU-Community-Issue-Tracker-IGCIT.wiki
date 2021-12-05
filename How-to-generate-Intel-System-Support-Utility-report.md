@@ -45,7 +45,7 @@ Under **Tools**, select **Anonymize SSU report**
 
 ![](images/ssu/ssuanon.png)
 
-Select the SSU output file
+Select the SSU output file you generated in previous steps
 
 ![](images/ssu/ssuanonselfile.png)
 
