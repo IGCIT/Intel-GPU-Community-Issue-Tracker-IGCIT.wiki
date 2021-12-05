@@ -107,7 +107,7 @@ Under **Tools** -> **Crash Dumps**, select **Fix watchdog dumps generation**
 
 Reproduce your issue, and, when it occurs, look for the following locations: See [dumps locations table](#dumps-locations-table)
 
-Compress all the logs and attach the archive (.zip) to your issue
+Compress all the logs and attach the archive (.zip) to your issue, or, if its size is greater than 25Mb, upload it somewhere and paste the link
 
 **Note**:
 
