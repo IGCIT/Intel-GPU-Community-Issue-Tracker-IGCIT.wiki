@@ -90,7 +90,7 @@ The output archive is placed in the same directory where _IGCIT Helper_ resides
 
 ![](images/obtainCrashDumps/igcithelperextdarch.png)
 
-Do **NOT** rename the archive and upload it in your issue or, if its size is greater than 25Mb, upload it somewhere and paste the link
+Do **NOT** rename the archive and upload it to your issue, or, if its size is greater than 25Mb, upload it somewhere and paste the link
 
 The **-decKey** file contains the key to decrypt your dumps archive
 
