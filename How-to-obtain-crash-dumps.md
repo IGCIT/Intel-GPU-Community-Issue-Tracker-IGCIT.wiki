@@ -66,7 +66,7 @@ Under **Tools** -> **Crash Dumps**, select **Clear Windows dump folders**
 
 Press **Yes** to confirm and delete old dump files
 
-![](images/obtainCrashDumps/igcithelpercleardconf.png)
+![](images/obtainCrashDumps/igcithelpercdumpsconfr.png)
 
 Now reproduce your issue, and, when it occurs and dumps are generated, run _IGCIT Helper_ and follow these instructions
 
