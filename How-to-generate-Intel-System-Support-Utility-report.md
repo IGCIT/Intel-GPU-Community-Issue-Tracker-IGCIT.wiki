@@ -28,11 +28,7 @@ Give it a name, select the output folder and click **Save**
 
 ![](images/ssu/ssureportfile.jpg)
 
----
-
-### Anonymize SSU report
-
----
+## Anonymize SSU report
 
 The following data will be removed:
 
