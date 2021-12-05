@@ -20,7 +20,7 @@ see [How to obtain crash dumps](https://github.com/IGCIT/Intel-GPU-Community-Iss
 
 ![](images/igcithelper/igcithelpertdr.png)
 
-see [GPU drivers crash with long computations](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/GPU-drivers-crash-with-long-computations) for more info.
+see [GPU drivers crash with long computations](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/GPU-drivers-crash-with-long-computations)
 
 ### Anonymize SSU report
 
