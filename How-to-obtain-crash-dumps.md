@@ -8,7 +8,7 @@ Under **Tools** -> **Crash Dumps**, select **Enable** (requires Admin rights)
 
 ![](images/obtainCrashDumps/igcithelperenablecdumps.png)
 
-Press **Yes** to continue and set all the required settins
+Press **Yes** to continue and set all the required settings
 
 ![](images/obtainCrashDumps/igcithelpercdumpsconfr.png)
 
@@ -56,6 +56,10 @@ Reboot your device to apply the changes
 
 _IGCIT Helper_ will ask for Admin rights to perform the following actions
 
+You need to clean the dump folders first to remove old and unwanted dumps
+
+You can do this manually or with IGCIT Helper
+
 Under **Tools** -> **Crash Dumps**, select **Clear Windows dump folders**
 
 ![](images/obtainCrashDumps/igcithelpercleardumps.png)
@@ -63,6 +67,8 @@ Under **Tools** -> **Crash Dumps**, select **Clear Windows dump folders**
 Press **Yes** to confirm and delete old dump files
 
 ![](images/obtainCrashDumps/igcithelpercleardconf.png)
+
+Now reproduce your issue, and, when it occurs and dumps are generated, run _IGCIT Helper_ and follow these instructions
 
 Under **Tools** -> **Crash Dumps**, select **Extract dump files** (**internet connection required**)
 
