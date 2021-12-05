@@ -104,6 +104,8 @@ Under **Tools** -> **Crash Dumps**, select **Fix watchdog dumps generation**
 
 ![](images/obtainCrashDumps/igcithelpercdumpfwatch.png)
 
+---
+
 ### Without IGCIT Helper
 
 Reproduce your issue, and, when it occurs, look for the following locations: See [dumps locations table](#dumps-locations-table)
@@ -118,6 +120,7 @@ If _TDR_ dump files (**WATCHDOG\*.dmp**) are not generated any more, run the fol
 reg delete HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\CrashControl\LiveKernelReports\WATCHDOG /f
 ```
 
+---
 
 ### Dumps locations table
 
