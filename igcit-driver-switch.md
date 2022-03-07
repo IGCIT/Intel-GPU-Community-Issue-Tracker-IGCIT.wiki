@@ -3,7 +3,7 @@
 [[/images/igcit-driver-switch2.png|IGCIT Driver Switch UI]]
 
 #### Requirements
-* Windows 10 (64bit)
+* A recent version of Windows (64bit)
 * Powershell
 * 6th+ generation Intel GPU
 * Compressed ( _**.zip**_ ) Intel driver packages
@@ -14,7 +14,11 @@
 
 _**Note 2:**_ This program requires Admin rights!
 
-_**Note 3:**_ Make sure undervolt and similar changes to your OS are not applied when loading a driver!
+_**Note 3:**_ If you load a driver version higher than the one currently installed, the new driver will replace it
+
+_**Note 4:**_ Downgrades will not replace your installed driver and you can switch back with the **Restore** button
+
+_**Note 5:**_ Make sure undervolt and similar changes to your OS are not applied when loading a driver!
 
 **Load a driver:**
 
