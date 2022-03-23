@@ -1,8 +1,8 @@
 ## Intel driver updates and changelogs for integrated GPUs
 
-**Stable release** (1404)
+**Stable release** (1631)
 
-[download](https://www.intel.com/content/www/us/en/download/19344/intel-graphics-windows-dch-drivers.html) - [release notes](https://downloadmirror.intel.com/723911/ReleaseNotes_101.1404.pdf)
+[download](https://www.intel.com/content/www/us/en/download/19344/intel-graphics-windows-dch-drivers.html) - [release notes](https://downloadmirror.intel.com/726600/ReleaseNotes_101.1631.pdf)
 
 **Beta release** (1121)
 
