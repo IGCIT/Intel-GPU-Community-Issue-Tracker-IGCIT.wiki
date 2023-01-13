@@ -1,15 +1,13 @@
 # Intel drivers
 
-## Integrated
+## Intel® 6th-10th Gen Processor Graphics
 
-**Stable releases**: [Intel® Graphics – Windows* DCH Drivers](https://www.intel.com/content/www/us/en/download/19344/intel-graphics-windows-dch-drivers.html)
-
-**Beta releases**: [Intel® Graphics - BETA Windows* DCH Drivers](https://www.intel.com/content/www/us/en/download/19387/intel-graphics-beta-windows-dch-drivers.html)
+[Download](https://www.intel.com/content/www/us/en/download/762755/intel-6th-10th-gen-processor-graphics-windows.html)
 
 
-## Arc
+## Intel® Arc™ & Iris® Xe Graphics
 
-**Stable releases**: [Intel® Graphics – Windows* DCH Drivers](https://www.intel.com/content/www/us/en/download/726609/intel-arc-graphics-windows-dch-driver.html)
+**Stable releases (WHQL)**: [Download](https://www.intel.com/content/www/us/en/download/726609/intel-arc-iris-xe-graphics-whql-windows.html)
 
 
-**Beta releases**: [Intel® Graphics - BETA Windows* DCH Drivers](https://www.intel.com/content/www/us/en/download/729157/intel-arc-graphics-windows-dch-driver-beta.html)
+**Beta releases**: [Download](https://www.intel.com/content/www/us/en/download/729157/intel-arc-iris-xe-graphics-beta-windows.html)
