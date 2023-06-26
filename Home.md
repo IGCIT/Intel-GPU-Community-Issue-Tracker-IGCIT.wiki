@@ -12,7 +12,7 @@
 
 **Tools**
 
-* [IGCIT Driver Switch](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/igcit-driver-switch)
+* [IGCIT Driver Switch](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/IGCIT-Driver-Switch)
 * [IGCIT Helper](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/IGCIT-Helper)
 
 ---
