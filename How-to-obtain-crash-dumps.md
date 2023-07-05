@@ -2,8 +2,6 @@
 
 ## IGCIT Helper (method 1)
 
-Download latest **IGCIT Helper** release from [here](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/releases)
-
 Go to **Tools**, in **Crash dumps** section, click  **Enable**
 
 ![](images/obtainCrashDumps/igcithelperenablecdumps.png)
