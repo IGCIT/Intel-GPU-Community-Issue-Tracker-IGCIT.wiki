@@ -28,7 +28,7 @@ Give it a name, select the output folder and click **Save**
 
 ![](images/ssu/ssureportfile.jpg)
 
-## Anonymize SSU report
+## Anonymize SSU report (IGCIT Helper)
 
 The following data will be removed:
 
@@ -41,8 +41,6 @@ The following data will be removed:
  * Serial Numbers
 
 ---
-
-Download latest **IGCIT Helper** release from [here](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/releases)
 
 Go to **Tools**, in **SSU report** section, click **Anonymize**
 
