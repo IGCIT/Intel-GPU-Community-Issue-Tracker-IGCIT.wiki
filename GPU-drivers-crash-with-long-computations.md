@@ -16,8 +16,6 @@ Here are two methods to edit **TDR** values.
 
 ## IGCIT Helper (method 1)
 
-Download latest version of **IGCIT Helper** from [Releases](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/releases/latest)
-
 Go to **Tools**, in **TDR delay** section
 
 ![](images/tdrDelayWrkrnd/helpertdrset.png)
