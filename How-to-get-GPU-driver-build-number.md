@@ -2,9 +2,9 @@ You can get the GPU driver build number by using [**_IGCIT Helper_**](https://gi
 
 ---
 
-### How to manually get the GPU driver build number
+# How to get the GPU driver build number
 
-#### DxDiag _[Method 1]_
+## DxDiag (method 1)
 
 Right click _**Windows start button**_
 
@@ -28,7 +28,7 @@ Get your GPU driver _**Version**_ from here
 
 ![](images/dxdiagDriverVer.jpg)
 
-#### Intel Graphics Command Center _[Method 2]_
+## Intel Graphics Command Center (method 2)
 
 Open the _**Intel Graphics Command Center**_
 

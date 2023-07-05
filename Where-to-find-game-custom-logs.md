@@ -1,4 +1,4 @@
-## Game custom logs
+# Where to find dame custom logs
 
 Some games may provide custom logs to ease the debug of issues in their user settings folder.
 
@@ -8,19 +8,19 @@ _Rocket League_ is an example: [How Do I Gather Logs? - Rocket League](https://s
 
 Look for this information in the game or developer site, but if you can't find anything useful, you can usually look for them in one of the following locations:
 
-### Documents folder
+## Documents folder
 
 ![](images/documents.jpg)
 
 ---
 
-### Saved Games folder
+## Saved Games folder
 
 ![](images/savedgames.jpg)
 
 ---
 
-### AppData/Local folder
+## AppData/Local folder
 
 **[Option 1]**
 

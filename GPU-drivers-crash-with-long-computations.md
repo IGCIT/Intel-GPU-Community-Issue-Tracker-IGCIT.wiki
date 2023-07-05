@@ -1,5 +1,4 @@
-## GPU drivers crash with long computations
-
+# GPU drivers crash with long computations
 
 _This wiki page describes a workaround that is applicable to all GPU vendors._
 
@@ -15,27 +14,21 @@ Quote from [Adobe Substance 3D Painter docs](https://substance3d.adobe.com/docum
 
 Here are two methods to edit **TDR** values.
 
-### 1. IGCIT Helper
+## IGCIT Helper (method 1)
 
 Download latest version of **IGCIT Helper** from [Releases](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/releases/latest)
 
-Open **Tools** menu and click **Edit TDR delay values**
+Go to **Tools**, in **TDR delay** section
 
-![](images/tdrDelayWrkrnd/helpertdrset.jpg)
+![](images/tdrDelayWrkrnd/helpertdrset.png)
 
-Change **TdrDelay** and **TdrDdiDelay** value and click **Apply changes**
+Change **TdrDelay** and **TdrDdiDelay** value and click **Apply**
 
 (_60 is a recommended value, you are free to change that to whatever you need_)
 
-![](images/tdrDelayWrkrnd/helpertdrform.jpg)
+## Manually (method 2)
 
-Click **Yes** to reboot your system and apply the changes
-
-![](images/tdrDelayWrkrnd/helpertdrrbt.jpg)
-
-### 2. Manually edit Windows registry values
-
-### - If you are using a non-admin Windows account:
+### If you are using a non-admin Windows account:
 
 Open Windows start menu
 
@@ -47,7 +40,7 @@ Type **regedit** and **Run as administrator**
 
 (screenshot courtesy of Hyatice)
 
-### - If you are using a standard Windows account:
+### If you are using a standard Windows account:
 
 Right click **Windows start button**
 

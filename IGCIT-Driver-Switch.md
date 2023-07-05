@@ -1,4 +1,4 @@
-### IGCIT Driver Switch
+# IGCIT Driver Switch
 
 [[/images/igcitdrvswitch-ui.png|IGCIT Driver Switch UI]]
 
@@ -6,11 +6,11 @@
 This tool aims to make easier to test multiple driver versions for regressions/issues
 
 
-#### Requirements
+## Requirements
 * Windows 10 1909 or higher / Windows 11
 * 7th generation Intel GPU or above (legacy, Xe, Arc)
 
-#### How to use
+## How to use
 
 _**Note:**_ This program requires Admin rights for drivers restore and load operations
 
@@ -34,7 +34,7 @@ Currently loaded driver is unpacked in _**extracted_tmp**_ folder.
 * Click _**Restore Driver**_ to restore your driver to the one installed in your OS ( _**your screen may turn black for a few seconds**_ )
 
 
-### FAQs
+## FAQs
 
 > **Q:**
 > 

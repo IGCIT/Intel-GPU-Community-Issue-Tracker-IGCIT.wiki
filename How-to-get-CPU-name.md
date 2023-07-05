@@ -2,7 +2,7 @@ You can get the CPU name by using [**_IGCIT Helper_**](https://github.com/IGCIT/
 
 ---
 
-### How to manually get the CPU name
+# How to get the CPU name
 
 Right click _**Windows start button**_
 

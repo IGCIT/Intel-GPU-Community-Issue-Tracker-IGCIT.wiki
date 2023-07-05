@@ -2,7 +2,7 @@ You can get the Windows build number by using [**_IGCIT Helper_**](https://githu
 
 ---
 
-### How to manually get the Windows build number
+# How to get the Windows build number
 
 Right click _**Windows start button**_
 

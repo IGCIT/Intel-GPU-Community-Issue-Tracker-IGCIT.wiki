@@ -1,3 +1,5 @@
+# How to clear DirectX shader cache
+
 When you install a driver update, you may want to clear DirectX cache to avoid issues and build a new clean cache for that driver version.
 
 Follow these simple steps to do so:
