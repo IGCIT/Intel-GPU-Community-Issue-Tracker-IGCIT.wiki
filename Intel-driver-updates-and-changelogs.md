@@ -7,7 +7,4 @@
 ---
 ## Intel® Arc™ & Iris® Xe Graphics
 
-**Stable releases (WHQL)**: [Download](https://www.intel.com/content/www/us/en/download/726609/intel-arc-graphics-windows-dch-driver.html)
-
-
-**Beta releases**: [Download](https://www.intel.com/content/www/us/en/download/729157/intel-arc-iris-xe-graphics-beta-windows.html)
+[Download](https://www.intel.com/content/www/us/en/download/785597/intel-arc-iris-xe-graphics-windows.html)
