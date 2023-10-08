@@ -39,6 +39,7 @@ The following data will be removed:
  * Your username
  * Network Name/Profile
  * Serial Numbers
+ * Net Connection IDs
 
 ---
 
