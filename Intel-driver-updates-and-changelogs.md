@@ -1,5 +1,3 @@
-# Intel drivers
-
 ## Intel® 7th-10th Gen Processor Graphics
 
 [Download](https://www.intel.com/content/www/us/en/download/776137/intel-7th-10th-gen-processor-graphics-windows.html)
