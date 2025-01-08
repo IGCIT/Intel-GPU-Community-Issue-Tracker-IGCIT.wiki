@@ -6,7 +6,7 @@
 
 **Drivers**
 
-* [Driver updates and changelogs](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/Intel-driver-updates-and-changelogs)
+* [Driver updates](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/Intel-driver-updates)
 * [Stop Windows Update drivers downgrade](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/wiki/Stop-Windows-Update-drivers-downgrade)
 ---
 
