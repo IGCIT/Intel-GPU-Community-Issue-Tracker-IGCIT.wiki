@@ -95,4 +95,4 @@ This is how it should looks like now
 ### Credits
 
 * [Saracchini](https://github.com/Saracchini) for finding this
-* Abobe for _TDR crash_ documentation page
+* Adobe for _TDR crash_ documentation page

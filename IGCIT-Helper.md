@@ -1,17 +1,8 @@
 ### IGCIT Helper
 
-![](images/igcithelper/IGCITHelperScr.png)
-
-**IGCIT Helper** is small utility to easily extract all the required device information to submit an issue in **IGCIT**.
-
-Download latest release [here](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/releases/tag/igcit-help-v201).
+Download latest release [here](https://github.com/IGCIT/IGCIT-Helper/releases).
 
 ---
-
-## Tools section
-
-![](images/igcithelper/helperTools1.png)
-![](images/igcithelper/helperTools2.png)
 
 ### Crash Dumps
 
