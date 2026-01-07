@@ -2,12 +2,14 @@
 
 [Download](https://www.intel.com/content/www/us/en/download/776137/intel-7th-10th-gen-processor-graphics-windows.html)
 
----
-## Intel® Arc™ Graphics, Intel® Iris® Xe Graphics and Intel® Core™ Ultra Processors with Intel® Arc™ Graphics
+## Intel® 11th – 14th Gen Processor Graphics
 
-[Download](https://www.intel.com/content/www/us/en/download/785597/intel-arc-iris-xe-graphics-windows.html)
+[Download](https://www.intel.com/content/www/us/en/download/864990/intel-11th-14th-gen-processor-graphics-windows.html)
 
----
+## Intel® Arc™ Graphics
+
+[Download](https://www.intel.com/content/www/us/en/download/785597/intel-arc-graphics-windows.html)
+
 ## Older driver packages
 [Download - TechPowerUp](https://www.techpowerup.com/download/intel-graphics-drivers/)
 
