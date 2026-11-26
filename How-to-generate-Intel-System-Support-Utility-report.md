@@ -1,6 +1,6 @@
 # How to generate Intel System Support Utility report
 
-Download latest version of **Intel System Support Utility** from [here](https://www.intel.com/content/www/us/en/download/18377/25293/intel-system-support-utility-for-windows.html).
+Download latest version of **Intel System Support Utility** from [here](https://www.intel.com/content/www/us/en/download/18377/intel-system-support-utility-for-windows.html).
 
 Run **ssu.exe** and check **Everything**
 
